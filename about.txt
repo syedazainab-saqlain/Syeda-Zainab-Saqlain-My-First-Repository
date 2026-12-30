@@ -1,3 +1,2 @@
-Name: Your Name
-Class: Your Class
-This is my first Git repository.
+Name: Syeda Zainab Saqlain
+Class: BsCS Blue
